@@ -1,0 +1,14 @@
+.gradle/
+build/
+out/
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+*.class
+*.mv.db
+*.trace.db
+*.lock.db
+*.temp.db
